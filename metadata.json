@@ -1,0 +1,6 @@
+{
+  "name": "To-Do List",
+  "description": "A modern, clean To-Do List app built with Jetpack Compose and Room Database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
